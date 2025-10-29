@@ -1,0 +1,28 @@
+[
+    {
+      "id": "doc1",
+      "title": "Refund Policy",
+      "text": "Customers can request a refund within 30 days of purchase. Refunds are processed within 5 business days after approval."
+    },
+    {
+      "id": "doc2",
+      "title": "Shipping Information",
+      "text": "Orders are shipped within 2 business days. Standard shipping takes 5-7 days. Express options are available at checkout."
+    },
+    {
+      "id": "doc3",
+      "title": "Account Security",
+      "text": "Never share your password or one-time codes. Our support team will never ask for your credentials."
+    },
+    {
+      "id": "doc4",
+      "title": "Subscription Cancellation",
+      "text": "Users can cancel subscriptions anytime from their account dashboard. Cancellation is effective immediately, and prorated refunds may apply."
+    },
+    {
+      "id": "doc5",
+      "title": "Privacy Policy",
+      "text": "We collect minimal personal data and store it securely. Users can request deletion of their data via the privacy portal."
+    }
+  ]
+  
